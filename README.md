@@ -23,6 +23,11 @@ Libraries are included in the Software under the following license terms:
 
 ### Usage
 
+1. Grab a release build for your OS (the app is a console program, compiled for Windows/Linux/MacOS) and run it from a console/command line.
+2. Place `settings.json` next to the executable. It lists `SettingsFileNames` — one settings file per compounder instance; ready-to-edit examples live in `Crypto LP Compounder/Settings/` (`settings_WBNB-MOMA.json`, `settings_WFTM-TOMB.json`, `settings_WFTM-YEL.json`).
+3. Each per-instance settings file describes the farm/pair to compound. On startup the app checks every setting and interactively prompts for values that are missing or invalid.
+4. The console window shows the live status of all instances; the web API endpoints listed below are served at the `WebApiURL` configured in `settings.json` (default `http://127.0.0.1:5050`).
+
 If you like this project and wish to support me, you may donate to the following address (Ethereum/BSC/Polygon/Fantom/Harmony etc)
     
     0x9172ff7884CEFED19327aDaCe9C470eF1796105c
